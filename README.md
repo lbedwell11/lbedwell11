@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+Welcome to my page! My name is Lindsey. I have a passion for automation and developing data models that support decision-making. I work with SQL, R, Python, and modern data platforms to transform raw data into reliable insights that drive impact.
+
 <!--
 **lbedwell11/lbedwell11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
